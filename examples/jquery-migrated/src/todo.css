@@ -1,0 +1,6 @@
+#main,
+#footer {
+	display: none;
+}
+
+#main, #footer { display: block; }
